@@ -1,0 +1,14 @@
+# TODO : compléter ce manifeste pour lancer l'application « visites » dans un Pod
+apiVersion: v1
+kind: Pod
+metadata:
+  name: visites-pod
+  labels:
+    app: visites
+spec:
+  containers:
+    - name: web
+      image: visites:v1
+      imagePullPolicy: Never
+      ports:
+        - containerPort: 5000
